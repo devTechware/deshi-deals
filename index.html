@@ -33,7 +33,7 @@
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <!-- Configure Tailwind to use Google Fonts -->
-    <script>
+    <!-- <script>
       tailwind.config = {
         theme: {
           extend: {
@@ -43,7 +43,7 @@
           },
         },
       };
-    </script>
+    </script> -->
   </head>
   <body class="font-sans">
     <header class="flex justify-center items-center gap-2 py-4">
@@ -83,7 +83,7 @@
         />
       </section>
       <section class="w-10/12 mx-auto grid grid-cols-12 gap-20 mt-52 pb-52">
-        <section class="col-span-9 space-y-14">
+        <section id="product-container" class="col-span-9 space-y-14">
           <div>
             <h3 class="text-4xl font-semibold mb-7">Kitchenware</h3>
             <div class="grid grid-cols-3 gap-6">
@@ -108,7 +108,7 @@
                   <p><span>150.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -136,7 +136,7 @@
                   <p><span>250.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -164,7 +164,7 @@
                   <p><span>750.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -197,7 +197,7 @@
                   <p><span>300.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -225,7 +225,7 @@
                   <p><span>1200.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -253,7 +253,7 @@
                   <p><span>3000.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -286,7 +286,7 @@
                   <p><span>3000.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -314,7 +314,7 @@
                   <p><span>4000.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -342,7 +342,7 @@
                   <p><span>10000.00</span> TK</p>
                   <div class="card-actions">
                     <button
-                      class="btn bg-[#E527B2] font-semibold text-white border-0"
+                      class="card-btn btn bg-[#E527B2] font-semibold text-white border-0"
                     >
                       Add to Cart
                     </button>
@@ -366,27 +366,20 @@
           </div>
           <div class="bg-white mt-11 p-6 space-y-4 pb-40">
             <div id="cart-container">
-              <div
-                class="bg-[#1111110d] px-4 py-3 flex justify-between items-center rounded-xl"
-              >
-                <img class="w-24" src="./assets/kitchen-1.png" alt="" />
-                <div class="space-y-4">
-                  <h2 class="card-title">K. Accessories</h2>
-                  <p><span>750.00</span> TK</p>
-                </div>
-              </div>
+              
             </div>
             <div class="border-y-2 border-[#1111110d]">
               <p class="py-2 text-2xl font-medium">
-                Total price: <span class="text-[#11111180]">0</span
+                Total price:
+                <span id="total-price" class="text-[#11111180]">0</span
                 ><span class="text-[#11111180]"> TK</span>
               </p>
               <p class="py-2 text-2xl font-medium">
-                Discount : <span class="text-[#11111180]">0</span
+                Discount : <span id="discount" class="text-[#11111180]">0</span
                 ><span class="text-[#11111180]"> TK</span>
               </p>
               <p class="py-2 text-2xl font-medium">
-                Total : <span class="text-[#11111180]">0</span
+                Total : <span id="total" class="text-[#11111180]">0</span
                 ><span class="text-[#11111180]"> TK</span>
               </p>
             </div>
