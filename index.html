@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deshi Deals</title>
+
+    <!-- font awesome cdn -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Google font work sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- daisyui cdn -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+
+    <!-- tailwind CSS cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Configure Tailwind to use Google Fonts -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ["Work Sans", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="font-sans">
+    <header class="flex justify-center items-center gap-2 my-4">
+      <!-- Nav bar Section -->
+      <figure>
+        <img class="w-20" src="./assets/logo.png" alt="" srcset="" />
+      </figure>
+      <section>
+        <h2 class="text-[#e71580] text-5xl">
+          Deshi <span class="font-bold">Deals</span>
+        </h2>
+        <p class="text-[#797075] text-xl">Cheap Price , Best Quality</p>
+      </section>
+    </header>
+    <main class="border-t-1">
+      <!-- Hero Section -->
+      <section
+        class="bg-gradient-to-b from-[#FFFFFF] to-[#F6DDEA] text-center pt-32"
+      >
+        <h1 class="text-6xl font-bold">
+          Purchase TK 200 or above & get <br />
+          <span class="text-[#e71580]">20% off</span>
+        </h1>
+        <div class="flex justify-center items-center gap-10 mt-10 -mb-30">
+          <p class="text-2xl font-medium">Use Promo Code</p>
+          <button class="btn btn-secondary font-bold text-2xl px-12">
+            SELL200
+          </button>
+        </div>
+        <img
+          class="mx-auto translate-y-1/6"
+          src="./assets/hero-bg.png"
+          alt=""
+          srcset=""
+        />
+      </section>
+      <section></section>
+    </main>
+    <script src="./index.js"></script>
+  </body>
+</html>
